@@ -40,4 +40,19 @@ I'm leaving that in the writeup rather than quietly fixing it and pretending it 
 
 ## The thing that almost broke the demo
 
+
+
+
+
 Two days before presenting, I realized the whole live-attack demo depended on being on the same network as my VMs, which I would not be on presentation day. Rather than try to bridge networks or expose anything to the internet, the fix was to stop depending on the VMs for the demo at all: n8n runs locally on `localhost`, so replaying a saved real alert through `Invoke-RestMethod` exercises the entire pipeline, VirusTotal lookup, AI call, Discord post, with zero dependency on which Wi-Fi I'm connected to. The live VM attack became a nice-to-have instead of the one thing the whole presentation hinged on.
+
+
+
+
+https://github.com/user-attachments/assets/431cefcb-ff2a-405e-82f5-ea9205718c1e
+
+<img width="455" height="737" alt="diagrambrx" src="https://github.com/user-attachments/assets/09c58bb3-bbb0-4af6-81b9-28446e745d40" />
+
+<img width="1305" height="267" alt="pf12" src="https://github.com/user-attachments/assets/c6a6e3ad-2bf9-4324-bc08-bd1a6f4340d2" />
+
+
